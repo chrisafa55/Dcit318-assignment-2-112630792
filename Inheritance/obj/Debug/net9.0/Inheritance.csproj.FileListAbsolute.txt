@@ -1,0 +1,14 @@
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\bin\Debug\net9.0\Inheritance.exe
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\bin\Debug\net9.0\Inheritance.deps.json
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\bin\Debug\net9.0\Inheritance.runtimeconfig.json
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\bin\Debug\net9.0\Inheritance.dll
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\bin\Debug\net9.0\Inheritance.pdb
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\obj\Debug\net9.0\Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\obj\Debug\net9.0\Inheritance.AssemblyInfoInputs.cache
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\obj\Debug\net9.0\Inheritance.AssemblyInfo.cs
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\obj\Debug\net9.0\Inheritance.csproj.CoreCompileInputs.cache
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\obj\Debug\net9.0\Inheritance.dll
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\obj\Debug\net9.0\refint\Inheritance.dll
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\obj\Debug\net9.0\Inheritance.pdb
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\obj\Debug\net9.0\Inheritance.genruntimeconfig.cache
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Inheritance\obj\Debug\net9.0\ref\Inheritance.dll

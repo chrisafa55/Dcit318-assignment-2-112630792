@@ -1,0 +1,62 @@
+﻿using System;
+
+namespace OOPDemo2
+{
+    // Abstract base class
+    abstract class Shape
+    {
+        // Abstract method (must be implemented in derived classes)
+        public abstract double GetArea();
+    }
+
+    // Derived class Circle
+    class Circle : Shape
+    {
+        public double Radius { get; set; }
+
+        public Circle(double radius)
+        {
+            Radius = radius;
+        }
+
+        public override double GetArea()
+        {
+            return Math.PI * Radius * Radius;
+        }
+    }
+
+    // Derived class Rectangle
+    class Rectangle : Shape
+    {
+        public double Width { get; set; }
+        public double Height { get; set; }
+
+        public Rectangle(double width, double height)
+        {
+            Width = width;
+            Height = height;
+        }
+
+        public override double GetArea()
+        {
+            return Width * Height;
+        }
+    }
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            // Create a Circle object
+            Circle circle = new Circle(5.0);
+            Console.WriteLine("Circle Area: " + circle.GetArea());
+
+            // Create a Rectangle object
+            Rectangle rectangle = new Rectangle(4.0, 6.0);
+            Console.WriteLine("Rectangle Area: " + rectangle.GetArea());
+
+            Console.ReadLine(); // Keep console open
+        }
+    }
+}
+

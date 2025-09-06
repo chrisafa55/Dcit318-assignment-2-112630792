@@ -1,0 +1,14 @@
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\bin\Debug\net9.0\Abstract.exe
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\bin\Debug\net9.0\Abstract.deps.json
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\bin\Debug\net9.0\Abstract.runtimeconfig.json
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\bin\Debug\net9.0\Abstract.dll
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\bin\Debug\net9.0\Abstract.pdb
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\obj\Debug\net9.0\Abstract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\obj\Debug\net9.0\Abstract.AssemblyInfoInputs.cache
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\obj\Debug\net9.0\Abstract.AssemblyInfo.cs
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\obj\Debug\net9.0\Abstract.csproj.CoreCompileInputs.cache
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\obj\Debug\net9.0\Abstract.dll
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\obj\Debug\net9.0\refint\Abstract.dll
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\obj\Debug\net9.0\Abstract.pdb
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\obj\Debug\net9.0\Abstract.genruntimeconfig.cache
+C:\Users\CHRIS PC\Desktop\UNIVERSITY OF GHANA-LEGON\LEVEL 300 SEM. 2 REGISTERED\DCIT - 318 - PROGRAMMING II - 2025\Dcit318-assignment 2-112630792\Abstract\obj\Debug\net9.0\ref\Abstract.dll
